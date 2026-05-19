@@ -1,0 +1,51 @@
+book_id,student_id,book_name,days_issued,fine
+B1009,S2028,Database System Concepts,15,2
+B1008,S2030,The Catcher in the Rye,25,22
+B1007,S2002,Artificial Intelligence: A Modern Approach,35,42
+B1003,S2020,A Brief History of Time,17,6
+B1004,S2016,Design Patterns,16,4
+B1005,S2015,The Great Gatsby,7,0
+B1004,S2007,Design Patterns,13,0
+B1001,S2015,To Kill a Mockingbird,26,24
+B1003,S2016,A Brief History of Time,23,18
+B1003,S2021,A Brief History of Time,28,28
+B1006,S2007,Clean Code,7,0
+B1006,S2015,Clean Code,22,16
+B1003,S2004,A Brief History of Time,24,20
+B1004,S2013,Design Patterns,27,26
+B1003,S2014,A Brief History of Time,7,0
+B1006,S2024,Clean Code,29,30
+B1000,S2028,Introduction to Algorithms,32,36
+B1003,S2018,A Brief History of Time,9,0
+B1005,S2026,The Great Gatsby,4,0
+B1005,S2023,The Great Gatsby,26,24
+B1000,S2009,Introduction to Algorithms,12,0
+B1000,S2014,Introduction to Algorithms,14,0
+B1004,S2003,Design Patterns,12,0
+B1006,S2022,Clean Code,26,24
+B1009,S2016,Database System Concepts,13,0
+B1007,S2028,Artificial Intelligence: A Modern Approach,35,42
+B1004,S2028,Design Patterns,14,0
+B1008,S2022,The Catcher in the Rye,3,0
+B1001,S2003,To Kill a Mockingbird,5,0
+B1009,S2012,Database System Concepts,31,34
+B1001,S2022,To Kill a Mockingbird,32,36
+B1002,S2022,The Pragmatic Programmer,14,0
+B1003,S2024,A Brief History of Time,31,34
+B1002,S2003,The Pragmatic Programmer,12,0
+B1004,S2011,Design Patterns,27,26
+B1001,S2002,To Kill a Mockingbird,25,22
+B1007,S2002,Artificial Intelligence: A Modern Approach,15,2
+B1004,S2022,Design Patterns,23,18
+B1001,S2009,To Kill a Mockingbird,12,0
+B1004,S2015,Design Patterns,16,4
+B1006,S2004,Clean Code,23,18
+B1003,S2004,A Brief History of Time,20,12
+B1002,S2001,The Pragmatic Programmer,3,0
+B1006,S2028,Clean Code,32,36
+B1009,S2002,Database System Concepts,24,20
+B1003,S2026,A Brief History of Time,20,12
+B1007,S2022,Artificial Intelligence: A Modern Approach,15,2
+B1008,S2019,The Catcher in the Rye,23,18
+B1005,S2001,The Great Gatsby,11,0
+B1004,S2012,Design Patterns,26,24

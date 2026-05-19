@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Book_issued_details</title>
+    </head>
+    <body>
+        <h1>Book Issued Details</h1>
+        <table border="2" id="Book-issued-details">
+            <tr>
+                <th>no-of-student-issued</th>
+                <th>Average-day-issued</th>
+            </tr>
+            <tr>
+                <td>{{No_of_student_issued}}</td>
+                <td>{{average_days_issued }}</td>
+            </tr>
+        </table>
+        <br>
+        <img src="{{url_for('static',filename='histogram.png')}}" alt="Histogram">
+        <br><br>
+        <a href="/">Go Home</a>
+    </body>
+</html>
